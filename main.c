@@ -1,3 +1,10 @@
-//
-// Created by 16285696 on 24/03/2026.
-//
+#include <stdio.h>
+
+// Costante magica: entrambi la cambieranno!
+#define VALORE 0
+
+int main() {
+    printf("Il valore e': %d\n", VALORE);
+    return 0;
+}
+
